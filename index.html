@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENGUMUMAN SELEKSI IMAJATOS</title>
+
+    <link rel="STYLESHEET" href="style.css">
+
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https:/gstatic.com" crossorigin>
+
+    <link href="https:/fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="page">
+        <!--HALAMAN AWAL-->
+        <section CLASS="ANNOUNCEMENT" id="searchPage">
+
+            <div class="hero">
+                <h1>
+                    PENGUMUMAN SELEKSI PIMPINAN DAN STAFF
+                </h1>
+
+                <p class="hero-caption">
+                    KABINET PRANATA KARYA 2026/2027
+                </p>
+            </div>
+        
+            <div class="form-card">
+                <div class="form-heading">
+                    <h2>RESULT CHECK</h2>
+                    <p>
+                        Masukkan nama lengkap dan NIM sesuai dengan
+                        data yang digunakan saat mendaftar.
+                    </p>
+                </div>
+
+                <form id="searchForm">
+
+                    <div class="form-group">
+                        <label for="fullName">NAMA LENGKAP</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Masukkan nama lengkap"
+                            autocomplete="off"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nim">NIM</label>
+                        <input
+                            type="text"
+                            id="nim"
+                            placeholder="Masukkan NIM"
+                            autocomplete="off"
+                            required
+                            >
+                    </div>
+
+                    <button type="submit" id="submitButton">
+                        PERIKSA HASIL SELEKSI
+                        <span>→</span>
+                    </button>
+
+                    <p class="error-message" id="errorMessage"></p>
+
+                </form>
+            </div>
+
+            <footer>
+                <p>© IMAJATOS IPB UNIVERSITY</p>
+                <span>KABINET PRANATA KARYA 2026/2027</span>
+            </footer>
+
+        </section>
+
+        <!--HALAMAN HASIL-->
+        <section class="result-page hidden" id="resultPage">
+
+            <div class="result-card" id="resultCard">
+
+                <div class="result-status" id="resultStatus">
+                    LOLOS
+                </div>
+
+                <div class="result-content" id="resultContent">
+                    <!--isi hasil dimasukan oleh JavaScript-->
+                </div>
+
+            </div>
+
+            <button class="back-button" id="backButton">
+                ← KEMBALI
+            </button>
+
+            <footer>
+                <p>© IMAJATOS IPB UNIVERSITY</p>
+                <span>KABINET PRANATA KARYA 2026/2027</span>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <!--Confetti-->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
